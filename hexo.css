@@ -1,0 +1,38 @@
+h3{
+    text-align: right;
+    font-family: sans;
+    font-size: xx-large;
+    color: rgb(224, 14, 243)
+}
+p{
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 6px;
+    word-spacing: 13px;
+}
+table,th,td{
+    border: 3px solid rgb(29, 29, 219);
+    border-collapse: collapse;
+    width: 60%;
+    margin: auto;
+    
+    
+}
+th,td{
+    text-align: center;
+    vertical-align: middle;
+    padding: 20px;
+
+}
+a{
+    display: block;
+    text-align: center;
+    padding: 40px;
+    text-decoration: none;
+}
+a:hover{color: yellow;}
+.material-icons{
+    vertical-align: middle;
+}
+    
+
